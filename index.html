@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Infórmate y Vota - Portal Electoral</title>
+    <style>
+        /* Estilos CSS solicitados */
+        body {
+            background-color: #f4f7f6; /* Cambio de color de fondo */
+            color: #333333; /* Cambio de color de texto de párrafos */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Cambio de tipo de letra */
+            margin: 0;
+            padding: 0;
+        }
+
+        h1, h2, h3 {
+            color: #1a3a5a; /* Cambio de color de texto de títulos */
+        }
+
+        h1 { font-size: 36px; } /* Cambio de tamaño de encabezados */
+        p { font-size: 18px; line-height: 1.6; } /* Cambio de tamaño de párrafos */
+
+        nav {
+            background-color: #1a3a5a;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .seccion-productos {
+            background-color: #e2e8f0; /* Fondo diferente a la sección de productos */
+            padding: 20px;
+            margin: 20px;
+            border-radius: 8px;
+        }
+
+        img {
+            border: 5px solid #1a3a5a; /* Borde simple a la imagen */
+            display: block;
+            margin: 20px auto;
+            max-width: 400px;
+        }
+
+        table {
+            background-color: #ffffff; /* Color de fondo distinto a la tabla */
+            width: 80%;
+            margin: 20px auto;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid #ccc;
+            padding: 12px;
+            text-align: left;
+        }
+
+        form {
+            max-width: 500px;
+            margin: 40px auto; /* Alinear el formulario al centro */
+            padding: 20px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        input, textarea {
+            width: 100%;
+            margin-bottom: 10px;
+            padding: 8px;
+        }
+
+        footer {
+            background-color: #1a3a5a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <center><h1>Informate y Vota</h1></center>
+    </header>
+
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#candidatos">Candidatos</a>
+        <a href="#historia">Transparencia</a>
+        <a href="#contacto">Denuncias</a>
+    </nav>
+
+    <section id="inicio">
+        <center>
+            <h2>Bienvenido al Portal de Fiscalización Ciudadana</h2>
+            <p>Tu voto es la herramienta más poderosa. Aquí podrás encontrar el historial político, investigaciones y propuestas de quienes aspiran a la presidencia.</p>
+        </center>
+    </section>
+
+    <section>
+        <img src="https://images.unsplash.com/photo-1540910419391-40ca6060bd0c?auto=format&fit=crop&q=80&w=400" alt="Urna de votación transparente">
+    </section>
+
+    <article id="historia" style="padding: 20px; max-width: 800px; margin: auto;">
+        <h2>La importancia de conocer el historial</h2>
+        <p>A través de los años, hemos visto cómo las influencias y los debates moldean el futuro del país. Este portal nace para recopilar audios, videos y expedientes que permitan ver más allá de los discursos electorales.</p>
+    </article>
+
+    <section class="seccion-productos">
+        <h3>Ejes de Análisis del Candidato</h3>
+        <ul>
+            <li><strong>Historial Político:</strong> Cargos previos y resultados.</li>
+            <li><strong>Control Político:</strong> Investigaciones y debates realizados.</li>
+            <li><strong>Expediente Judicial:</strong> Investigaciones en curso y sentencias.</li>
+            <li><strong>Círculo de Influencia:</strong> Aliados y financistas de campaña.</li>
+        </ul>
+    </section>
+
+    <section>
+        <center><h3>Calendario de Debates y Eventos</h3></center>
+        <table>
+            <tr>
+                <th>Fecha</th>
+                <th>Evento</th>
+                <th>Temática Principal</th>
+            </tr>
+            <tr>
+                <td>15 de Octubre</td>
+                <td>Gran Debate Presidencial</td>
+                <td>Economía y Empleo</td>
+            </tr>
+            <tr>
+                <td>22 de Octubre</td>
+                <td>Foro de Transparencia</td>
+                <td>Corrupción e Influencias</td>
+            </tr>
+        </table>
+    </section>
+
+    <form id="contacto">
+        <h3>Reportar Información o Contacto</h3>
+        <label>Nombre:</label>
+        <input type="text" placeholder="Tu nombre">
+        
+        <label>Correo:</label>
+        <input type="email" placeholder="tu@correo.com">
+        
+        <label>Mensaje o Denuncia:</label>
+        <textarea rows="4" placeholder="Escribe aquí los detalles sobre algún candidato o consulta..."></textarea>
+        
+        <button type="submit" style="width: 100%; padding: 10px; background: #1a3a5a; color: white; border: none; cursor: pointer;">Enviar</button>
+    </form>
+
+    <footer>
+        <p>Contacto: info@informateyvota.org | Tel: +57 123 456 789</p>
+        <p>© 2026 - Por una democracia transparente.</p>
+    </footer>
+
+</body>
+</html>
